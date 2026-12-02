@@ -15,6 +15,7 @@ object Clothing : ModInitializer {
 		// Proceed with mild caution.
 
 		LOGGER.info("Hello Fabric world!")
+		ModItems.initialize()
 	}
 
 	fun id(path: String): Identifier
